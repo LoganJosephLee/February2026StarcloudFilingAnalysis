@@ -1,0 +1,50 @@
+field,value,unit,disclosed,source_document,notes
+Applicant,"Starcloud, Inc.",,yes,Narrative,"Redmond, WA. CTO Ezra Feilden"
+File number,SAT-LOA-20260202-00073,,yes,ICFS,Accepted for filing 2026-03-13
+Call sign,S00803,,yes,Schedule S,
+Date filed,2026-02-04,,yes,ICFS,
+Maximum satellites requested,88000,satellites,yes,Narrative,"Stated as up to 88,000"
+Simultaneously operating satellites (Schedule S),2,satellites,yes,"Schedule S, S3a",Conflicts with narrative
+Satellites deployed during license term (Schedule S),2,satellites,yes,"Schedule S, S3b",Conflicts with narrative
+Total orbital planes (Schedule S),2,planes,yes,"Schedule S, S3f",
+Orbit epoch date,2024-04-01,,yes,"Schedule S, S3c",Predates filing by ~22 months
+Operational lifetime,5,years,yes,"Schedule S, S1c",From date of launch
+Altitude range lower,600,km,yes,Narrative,Sun-synchronous
+Altitude range upper,850,km,yes,Narrative,Sun-synchronous
+Orbital shell width,50,km,yes,Narrative,Up to 50 km per shell
+Local crossing time,06:00,,yes,Narrative,Nominal
+Area-to-mass ratio after disposal,0.221,m2/kg,yes,ODAR,Per NASA-STD-8719.14C
+Passive decay time at 850 km,16.2,years,yes,ODAR,Failed satellite. DAS v3.2.6
+Disposal success probability (floor),0.99,probability,yes,ODAR,Committed minimum per satellite
+Disposal success probability (target),0.999,probability,yes,ODAR,Stated design target
+Collision probability with large objects,0.001,probability,yes,ODAR,Limit over total orbital lifetime
+Loss of control from small debris,0.01,probability,yes,ODAR,Per satellite. NASA DAS
+Reentry casualty risk,0.0001,probability,yes,ODAR,Per spacecraft
+Surviving component kinetic energy limit,15,joules,yes,ODAR,No component above this value
+Smallest spacecraft dimension,>10,cm,yes,ODAR,Trackability threshold
+Propellant type,water-based,,yes,ODAR,Triple redundant propulsion
+Fluid system pressure,<2,atmospheres,yes,ODAR,Thermal management and propulsion
+Ka-band transmit antenna gain,40,dBi,yes,Technical Attachment,At boresight
+Minimum elevation angle,30,degrees,yes,Technical Attachment,Parabolic Ka-band antennas
+Max EIRP density at 600 km,-56.2,dBW/Hz,yes,Technical Attachment,Beam TX1
+Max EIRP density at 850 km,-52.4,dBW/Hz,yes,Technical Attachment,Beam TX2
+Downlink band,18800-19300,MHz,yes,"Schedule S, S2",Space-to-Earth. TT&C backup only
+Uplink band,28600-29100,MHz,yes,"Schedule S, S2",Earth-to-space. TT&C backup only
+Satellite dry mass,,kg,no,,Not stated in any document
+Power per satellite,,kW,no,,Not stated in any document
+Radiator area,,m2,no,,Not stated in any document
+Solar array area,,m2,no,,Not stated in any document
+Payload compute capacity,,,no,,Not stated in any document
+Deployment schedule,,,no,,Not stated in reviewed documents
+Satellites per launch,,,no,,Not stated in any document
+Launch vehicle,,,no,,Starship referenced in narrative but not committed
+Milestone waiver requested,yes,,yes,Waiver Requests,"Seeks waiver of 25.164 (6yr 50%, 9yr 100%)"
+Surety bond waiver requested,yes,,yes,Waiver Requests,Seeks waiver of 25.165
+Surety bond cap under Part 25,5000000,USD,yes,Waiver Requests,Escalating bond capping at $5M
+Processing round waiver requested,yes,,yes,Waiver Requests,Sections 25.156 and 25.157
+Priority status,disclaimed,,yes,Waiver Requests,Applicant explicitly disclaims priority
+Schedule S formatting waiver requested,yes,,yes,Waiver Requests,Representative planes in lieu of full list
+Representative beam TX1 altitude,600,km,yes,Waiver Requests,Explains Schedule S count of 2
+Representative beam TX2 altitude,850,km,yes,Waiver Requests,Explains Schedule S count of 2
+Letters of interest cited,13100000000,USD,yes,Waiver Requests,From hyperscale cloud operators
+Satellites in orbit at filing,1,satellites,yes,Waiver Requests,"Starcloud-1, launched November 2025"
